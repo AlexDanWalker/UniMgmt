@@ -1,0 +1,17 @@
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/bin/Debug/net8.0/UniMgmt.Infrastructure.deps.json
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/bin/Debug/net8.0/UniMgmt.Infrastructure.runtimeconfig.json
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/bin/Debug/net8.0/UniMgmt.Infrastructure.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/bin/Debug/net8.0/UniMgmt.Infrastructure.pdb
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/bin/Debug/net8.0/UniMgmt.Domain.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/bin/Debug/net8.0/UniMgmt.Domain.pdb
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.csproj.AssemblyReference.cache
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.AssemblyInfoInputs.cache
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.AssemblyInfo.cs
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.csproj.CoreCompileInputs.cache
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.csproj.CopyComplete
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/refint/UniMgmt.Infrastructure.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.pdb
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/UniMgmt.Infrastructure.genruntimeconfig.cache
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Infrastructure/obj/Debug/net8.0/ref/UniMgmt.Infrastructure.dll

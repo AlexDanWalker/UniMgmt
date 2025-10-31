@@ -1,0 +1,67 @@
+services:
+  # 🛢 Servicio MySQL
+  mysql:
+    image: mysql:8.0
+    container_name: unimgmt_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: Qwe.123*
+      MYSQL_DATABASE: unimgmt_db
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - unimgmt_network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  # 🧭 Adminer (interfaz visual para la base de datos)
+  adminer:
+    image: adminer
+    container_name: unimgmt_adminer
+    restart: always
+    ports:
+      - "8080:8080"
+    networks:
+      - unimgmt_network
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  # 🚀 API principal
+  api:
+    build:
+      context: .
+      dockerfile: src/UniMgmt.Api/Dockerfile
+    container_name: unimgmt_api
+    restart: always
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: "http://+:5000"
+    ports:
+      - "5000:5000"
+    networks:
+      - unimgmt_network
+    depends_on:
+      mysql:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+# Volúmenes persistentes
+volumes:
+  mysql_data:
+
+# Red interna entre los contenedores
+networks:
+  unimgmt_network:
+    driver: bridge

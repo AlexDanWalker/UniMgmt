@@ -1,0 +1,11 @@
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/bin/Debug/net8.0/UniMgmt.Domain.deps.json
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/bin/Debug/net8.0/UniMgmt.Domain.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/bin/Debug/net8.0/UniMgmt.Domain.pdb
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/UniMgmt.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/UniMgmt.Domain.AssemblyInfoInputs.cache
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/UniMgmt.Domain.AssemblyInfo.cs
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/UniMgmt.Domain.csproj.CoreCompileInputs.cache
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/UniMgmt.Domain.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/refint/UniMgmt.Domain.dll
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/UniMgmt.Domain.pdb
+/home/walker-cohorte4/Documentos/C# WInDWalker/HistoriasDeUsuario/USerStory2/UniMgmt/src/UniMgmt.Domain/obj/Debug/net8.0/ref/UniMgmt.Domain.dll
